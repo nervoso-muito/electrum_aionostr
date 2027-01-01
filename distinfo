@@ -1,0 +1,5 @@
+$NetBSD$
+
+BLAKE2s (electrum-aionostr/0.0.11.tar.gz) = 20807bc5d345184576a2f6f029984921f212fc23d5aac27c1ccd3e1851aebfbf
+SHA512 (electrum-aionostr/0.0.11.tar.gz) = 4cd9decfc23a3f7163c62f76b7c26042fce4de521a56c4cd3d40331186e176f01fdfecc2dac5d3ae532bae5bf19c9cc5d729e643d8eb22fd61cda46805827238
+Size (electrum-aionostr/0.0.11.tar.gz) = 23429 bytes
